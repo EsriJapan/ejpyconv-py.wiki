@@ -3,7 +3,7 @@
 　　
 ![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)　　
 
-2. ArcGIS Pro を起動し、[カタログ] ウィンドウ → [フォルダー] を右クリックし [フォルダー接続の追加] を選択します。
+2. ArcGIS Pro を起動し、[ツールボックスに接続](https://pro.arcgis.com/ja/pro-app/help/projects/connect-to-a-toolbox.htm)します。[カタログ] ウィンドウ → [フォルダー] を右クリックし [フォルダー接続の追加] を選択します。
 
 　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/folder.png)
 
