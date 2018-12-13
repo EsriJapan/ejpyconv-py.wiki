@@ -1,5 +1,5 @@
 # EJPyConv の使用方法
-1. [ejpyconv-py](https://github.com/EsriJapan/ejpyconv-py) の [Clone or download] → [Download ZIP] から zip ファイルをダウンロードし、任意の場所に保存します。その後 zip ファイルを解凍します。
+1. [ejpyconv-py](https://github.com/EsriJapan/ejpyconv-py) の [Clone or download] → [Download ZIP] から zip ファイルをダウンロードし、任意の場所に保存します。その後 zip ファイルを解凍します。ツールボックスのみダウンロードする場合は[こちら](https://github.com/EsriJapan/ejpyconv-py/releases)の [EJPyConv_v1.0.0.zip] を任意の場所に保存し、zip ファイルを解凍してください。
 　　
 ![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)　　
 
