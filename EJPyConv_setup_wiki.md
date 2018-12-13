@@ -8,9 +8,9 @@
 
 　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/folder.png)
 
-3. [フォルダー接続の追加] ダイアログで EJPyConv を保存したフォルダーを選択し、[OK] をクリックします。
-  カタログウィンドウに EJPyConv フォルダーが追加されました。
+3. [フォルダー接続の追加] ダイアログで EJPyConv_vx.x.x を保存したフォルダーを選択し、[OK] をクリックします。
+  カタログウィンドウに EJPyConv_vx.x.x フォルダーが追加されました。
 
-4. [EJPyConv] → [EJPyConv.tbx] → [ジオメトリ操作] を選択し任意のツールを使用できます。
+4. [EJPyConvvx.x.x] → [EJPyConv.tbx] → [ジオメトリ操作] を選択し任意のツールを使用できます。
 
 　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/ejpyconv.png)
