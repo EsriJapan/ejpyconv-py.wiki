@@ -1,1 +1,16 @@
-# EJPyConv 使用方法
+# EJPyConv の使用方法
+1. [ejpyconv-py](https://github.com/EsriJapan/ejpyconv-py) の [Clone or download] → [Download ZIP] から zip ファイルをダウンロードし、任意の場所に保存します。その後 zip ファイルを解凍します。
+　　
+　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)　　
+
+2. ArcGIS Pro を起動し、[カタログ] ウィンドウ → [フォルダー] を右クリックし [フォルダー接続の追加] を選択します。
+
+　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/folder.png)
+
+　[フォルダー接続の追加] ダイアログで EJPyConv を保存したフォルダーを選択し、[OK] をクリックします。
+
+　カタログウィンドウに EJPyConv フォルダーが追加されました。
+
+　[EJPyConv] → [EJPyConv.tbx] → [ジオメトリ操作] を選択し任意のツールを使用できます。
+
+　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/ejpyconv.png)
