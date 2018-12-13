@@ -1,7 +1,7 @@
 # EJPyConv の使用方法
 1. [ejpyconv-py](https://github.com/EsriJapan/ejpyconv-py) の [Clone or download] → [Download ZIP] から zip ファイルをダウンロードし、任意の場所に保存します。その後 zip ファイルを解凍します。
 　　
-　![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)　　
+![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)　　
 
 2. ArcGIS Pro を起動し、[カタログ] ウィンドウ → [フォルダー] を右クリックし [フォルダー接続の追加] を選択します。
 
