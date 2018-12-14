@@ -1,5 +1,5 @@
 # ArcGIS Pro への設定方法
-1. ejpyconv-py の [release](https://github.com/EsriJapan/ejpyconv-py/releases) から 任意のバージョンの zip ファイルをクリックしてダウンロードします。ダウンロードした zip ファイルを任意の場所に解凍します。  
+1. ejpyconv-py の [release](https://github.com/EsriJapan/ejpyconv-py/releases) から 任意のバージョンの zip ファイルをクリックしてダウンロードします。ダウンロードした zip ファイルをパスに日本語を含まない任意の場所に解凍します。  
 ※ 画像は EJPyConv_v1.0.0.zip をダウンロードしています。
 　　
 ![](https://github.com/EsriJapan/ejpyconv-py/blob/master/image/download.png)
